@@ -1,0 +1,5 @@
+{
+  "name": "Quiz Master",
+  "description": "Une application d'animation de quiz interactive avec génération de questions par IA, supportant les modes solo et équipe.",
+  "requestFramePermissions": []
+}
